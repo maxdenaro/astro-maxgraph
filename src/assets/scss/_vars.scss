@@ -1,0 +1,13 @@
+// если вы хотите использовать sass-переменные - удалите root
+@use "./mixins/breakpoint.scss" as *;
+
+// colors
+:root {
+  // base
+  --font-family: "Nunito Sans", sans-serif;
+  --second-family: "Russo One", sans-serif;
+  --third-family: "Consolas", sans-serif;
+  --content-width: 1920px;
+  --container-offset: 40px;
+  --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
+}
